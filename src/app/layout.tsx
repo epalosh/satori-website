@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-const siteUrl = "https://satori-inference.com";
+// The live site is served from www (the apex redirects there), so canonical URLs use www.
+const siteUrl = "https://www.satori-inference.com";
 const siteTitle = "Satori Inference: The Agentic Data Platform for Manufacturing";
 const siteDescription =
   "Satori Inference unifies data across your ERP, MES, spreadsheets, and databases — then builds custom analytics software on-demand.";
@@ -61,6 +62,24 @@ const structuredData = {
         caption: "Satori Inference",
       },
       image: `${siteUrl}/satori-og.png`,
+      founder: [
+        {
+          "@type": "Person",
+          name: "Arnav Shah",
+          jobTitle: "Co-founder & CEO",
+          sameAs: ["https://www.linkedin.com/in/arnav-ashah"],
+        },
+        {
+          "@type": "Person",
+          name: "Ethan Palosh",
+          jobTitle: "Co-founder & CTO",
+          url: "https://www.ethanpalosh.com",
+          sameAs: [
+            "https://www.linkedin.com/in/ethanpalosh",
+            "https://github.com/epalosh",
+          ],
+        },
+      ],
     },
     {
       "@type": "WebSite",
